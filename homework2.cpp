@@ -4,7 +4,7 @@
 #include <algorithm>
 using namespace std;
 
-#https://github.com/edrich-rab/Homework2.git
+//https://github.com/edrich-rab/Homework2.git
 
 struct student{
     int ID;
